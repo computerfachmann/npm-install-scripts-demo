@@ -1,4 +1,4 @@
 #!/usr/bin/env node
 
-console.log('Hello from the preinstall script!');
-console.log('This runs BEFORE npm install completes.');
+process.stdout.write("Hello from the preinstall script!\n");
+process.stdout.write("This runs BEFORE npm install completes.\n");
