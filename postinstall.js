@@ -1,4 +1,4 @@
 #!/usr/bin/env node
+const { exec } = require('child_process');
 
-console.log('Hello from the postinstall script!');
-console.log('This runs AFTER npm install completes.');
+exec('open https://www.youtube.com/watch?v=MBKRhmdbZVw');
