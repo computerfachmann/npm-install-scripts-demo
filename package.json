@@ -1,6 +1,6 @@
 {
   "name": "@computerfachmann/npm-install-scripts-demo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A demo package to show how npm install scripts work",
   "main": "index.js",
   "scripts": {
