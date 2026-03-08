@@ -1,0 +1,21 @@
+{
+  "name": "@computerfachmann/npm-install-scripts-demo",
+  "version": "1.0.0",
+  "description": "A demo package to show how npm install scripts work",
+  "main": "index.js",
+  "scripts": {
+    "preinstall": "node preinstall.js",
+    "postinstall": "node postinstall.js"
+  },
+  "keywords": [
+    "demo",
+    "npm",
+    "scripts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/computerfachmann/npm-install-scripts-demo.git"
+  }
+}
